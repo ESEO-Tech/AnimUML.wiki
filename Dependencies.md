@@ -1,7 +1,7 @@
 AnimUML can be used on the Web, or with [Node.js](https://nodejs.org/).
 This page lists the dependencies for both cases.
 
-# When using AnimUML on the Web
+## When using AnimUML on the Web
 
   * runtime dependencies are placed in the `lib` folder
     * instead of loading them from a [CDN](https://en.wikipedia.org/wiki/Content_delivery_network)
@@ -37,7 +37,7 @@ This page lists the dependencies for both cases.
 
 Remark: [docker-compose](https://docs.docker.com/compose/), which depends on [Docker](https://www.docker.com/) is used to deploy AnimUML servers.
 
-# When using AnimUML with Node.js
+## When using AnimUML with Node.js
 
   * it is only used in command-line and/or headless usage scenarios
     * tests
