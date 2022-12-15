@@ -46,26 +46,26 @@ This page lists the dependencies for both cases.
     * defined in `package.json`
     * installable with `npm install`
     * for runtime
-      * subtle
+      * [subtle](https://www.npmjs.com/package/subtle)
         * an implementation of the web browser crypto API for Node.js
         * used to hash configurations
-      * websocket
+      * [websocket](https://www.npmjs.com/package/websocket)
         * an implementation of the WebSocket browser API for Node.js
         * used to connect to either of
           * remote analysis tools (e.g., [OBP](http://www.obpcdl.org/))
           * remote engines (e.g., the [EMI/UML](http://www.obpcdl.org/bare-metal-uml/) bare-metal UML interpreter)
           * controllable generated C code
     * for development
-      * webpack & babel modules
+      * [webpack](https://webpack.js.org/) & [Babel](https://babeljs.io/) modules
         * to build modules (see [[To Build or Not To Build]])
-      * nyc, istanbul & mocha
+      * [nyc](https://www.npmjs.com/package/nyc), [istanbul](https://www.npmjs.com/package/istanbul) & [mocha](https://www.npmjs.com/package/mocha)
         * for tests (see [[Tests]])
-      * svgdom
+      * [svgdom](https://www.npmjs.com/package/svgdom)
         * used to simulate an SVG context in Node.js
           * so that ATLc-based diagrams can be generated during tests
-      * dotenv
+      * [dotenv](https://www.npmjs.com/package/dotenv)
         * used to configure tests using a local .env file
-      * node-fetch
+      * [node-fetch](https://www.npmjs.com/package/node-fetch)
         * an implementation of the web browser fetch API for Node.js
-      * grammkit
+      * [grammkit](https://www.npmjs.com/package/grammkit)
         * PEG.js to railroad diagrams, used to generate diagrams for the documentation
