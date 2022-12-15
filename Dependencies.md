@@ -6,7 +6,7 @@ This page lists the dependencies for both cases.
   * runtime dependencies are placed in the `lib` folder
     * instead of loading them from a [CDN](https://en.wikipedia.org/wiki/Content_delivery_network)
     * so that using a locally deployed AnimUML server does not require internet access
-  * they are
+  * JavaScript dependencies are the following:
     * [Pako](https://nodeca.github.io/pako/): `pako.min.js` (or compression-only `pako_deflate.min.js`)
       * compression
         * to generate PlantUML URIs
@@ -24,6 +24,17 @@ This page lists the dependencies for both cases.
     * [`<zero-md>`](https://zerodevx.github.io/zero-md/): zero-md.min.js
       * along with its dependencies: marked.min.js, prism.min.js, and webcomponents-loader.min.js
       * for Markdown-based documents, such as doc.html / doc.md
+  * [Docker](https://www.docker.com/) image dependencies are the following:
+    * [traefik](https://traefik.io/)
+      * to route requests to corresponding services
+    * [plantuml](https://plantuml.com/)
+      * to generate PlantUML diagrams without overloading the [public server](https://plantuml.com/plantuml)
+      * a custom docker image is used to work around issues with the latest official images
+    * [nginx](https://www.nginx.com/)
+      * to serve static files (e.g., HTML, JavaScript)
+    * [spot](https://spot.lre.epita.fr/)
+      * to generate state diagrams from LTL expressions
+
 # When using AnimUML with Node.js
 
   * it is only used in command-line and/or headless usage scenarios
