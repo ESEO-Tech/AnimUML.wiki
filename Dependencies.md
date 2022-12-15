@@ -35,6 +35,8 @@ This page lists the dependencies for both cases.
     * [spot](https://spot.lre.epita.fr/)
       * to generate state diagrams from LTL expressions
 
+Remark: [docker-compose](https://docs.docker.com/compose/), which depends on [Docker](https://www.docker.com/) is used to deploy AnimUML servers.
+
 # When using AnimUML with Node.js
 
   * it is only used in command-line and/or headless usage scenarios
