@@ -2,7 +2,7 @@ Welcome to the AnimUML wiki!
 
 ## User Documentation
 
-The AnimUML user documentation is accessible from its user interface by clicking on the `Doc` hyperlink near the top-left of the GUI page (see screenshot below).
+The AnimUML user documentation is accessible from its user interface by clicking on the `Doc` hyperlink near the top-left of the GUI page (see tip of red arrow in screenshot below).
 
 ![image](https://user-images.githubusercontent.com/10452457/207874148-c4c27d52-5ac3-42ae-b6d9-fcbfacfe9c02.png)
 
