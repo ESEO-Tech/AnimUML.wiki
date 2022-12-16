@@ -8,6 +8,7 @@ The AnimUML user documentation is accessible from its user interface by clicking
 
 A few pages from this wiki may be nonetheless relevant to users:
 * [[Finding Models]]
+* [[Deployed Installations]]
 
 ## Administrator Documentation
 
