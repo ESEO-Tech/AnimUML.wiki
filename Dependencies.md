@@ -21,10 +21,10 @@ This page lists the dependencies for both cases.
           * to optimize loading & execution time
     * [Cassowary/JS](https://github.com/slightlyoff/cassowary.js/): c.js: 
       * For [ATLc](https://zenodo.org/record/5109454) constraints used in diagrams
+    * [param.js](https://www.w3.org/TR/SVGParamPrimer/param.js) from [SVG Parameters 1.0, Part 1: Primer](https://www.w3.org/TR/SVGParamPrimer/), with a few changes
     * [`<zero-md>`](https://zerodevx.github.io/zero-md/): zero-md.min.js
       * along with its dependencies: marked.min.js, prism.min.js, and webcomponents-loader.min.js
       * for Markdown-based documents, such as doc.html / doc.md
-    * [param.js](https://www.w3.org/TR/SVGParamPrimer/param.js) from [SVG Parameters 1.0, Part 1: Primer](https://www.w3.org/TR/SVGParamPrimer/), with a few changes
   * [Docker](https://www.docker.com/) image dependencies are the following:
     * [traefik](https://traefik.io/)
       * to route requests to corresponding services
@@ -40,12 +40,14 @@ Remark: [docker-compose](https://docs.docker.com/compose/), which depends on [Do
 
 ## When using AnimUML with Node.js
 
+All JavaScript dependencies used on the Web are also used with Node.js, except `<zero-md>` and its dependencies.
+
   * it is only used in command-line and/or headless usage scenarios
     * tests
     * exploration
     * command line tools
       * e.g., to automatically extract figures from a model
-  * uses npm-based dependencies
+  * Node.js-specific dependencies are npm-based
     * defined in `package.json`
     * installable with `npm install`
     * for runtime
