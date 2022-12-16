@@ -24,6 +24,7 @@ This page lists the dependencies for both cases.
     * [`<zero-md>`](https://zerodevx.github.io/zero-md/): zero-md.min.js
       * along with its dependencies: marked.min.js, prism.min.js, and webcomponents-loader.min.js
       * for Markdown-based documents, such as doc.html / doc.md
+    * [param.js](https://www.w3.org/TR/SVGParamPrimer/param.js) from [SVG Parameters 1.0, Part 1: Primer](https://www.w3.org/TR/SVGParamPrimer/), with a few changes
   * [Docker](https://www.docker.com/) image dependencies are the following:
     * [traefik](https://traefik.io/)
       * to route requests to corresponding services
