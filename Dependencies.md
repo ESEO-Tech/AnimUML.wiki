@@ -3,7 +3,7 @@ This page lists the dependencies for both cases.
 
 ## When using AnimUML on the Web
 
-  * runtime dependencies are placed in the `lib` folder
+  * most runtime dependencies are placed in the `lib` folder
     * instead of loading them from a [CDN](https://en.wikipedia.org/wiki/Content_delivery_network)
     * so that using a locally deployed AnimUML server does not require internet access
   * JavaScript dependencies are the following:
