@@ -6,7 +6,9 @@ The AnimUML user documentation is accessible from its user interface by clicking
 
 ![image](https://user-images.githubusercontent.com/10452457/207874148-c4c27d52-5ac3-42ae-b6d9-fcbfacfe9c02.png)
 
-A few pages from this wiki may be nonetheless relevant to users:
+A link to a tutorial is given at the beginning of the documentation.
+
+Although this wiki is mostly intended for developers, a few of its pages may nonetheless be relevant to users:
 * [[Finding Models]]
 * [[Deployed Installations]]
 
