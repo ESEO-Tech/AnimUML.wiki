@@ -26,7 +26,7 @@ The following layered architecture diagram represents AnimUML's high-level code 
   </tr>
   <tr>
     <td align="center"><a href="#executionsemantics">Execution/Semantics</a></td>
-    <td rowspan="3" align="center"><a href="#external-analysis-tools">External analysis tools</a></td>
+    <td rowspan="3" align="center"><a href="#external-analysis-tools">External Analysis Tools</a></td>
   </tr>
   <tr>
     <td colspan="3" align="center"><a href="#model-representation">Model Representation</a></td>
@@ -92,7 +92,7 @@ Some modules corresponding to each element of this diagram are listed below.
     * [AnimUMLTimedEngine.js](https://github.com/ESEO-Tech/AnimUML/blob/master/src/AnimUMLTimedEngine.js)
     * [AnimUMLSynchronousCommunicationEngine.js](https://github.com/ESEO-Tech/AnimUML/blob/master/src/AnimUMLSynchronousCommunicationEngine.js)
     * [PooledEngine.js](https://github.com/ESEO-Tech/AnimUML/blob/master/src/PooledEngine.js)
-  * analysis tools
+  * built-in analysis tools
     * [AnimUMLStaticAnalysis.js](https://github.com/ESEO-Tech/AnimUML/blob/master/src/AnimUMLStaticAnalysis.js)
     * [Explorer.js](https://github.com/ESEO-Tech/AnimUML/blob/master/src/Explorer.js)
       * deprecated in favor of [z2mc](https://github.com/teodorov/z2mc-javascript)
@@ -115,7 +115,7 @@ Some modules corresponding to each element of this diagram are listed below.
       * interaction (sequence diagram) interpreter
       * work in progress
 
-### External analysis tools
+### External Analysis Tools
 
   * [RemoteTool.js](https://github.com/ESEO-Tech/AnimUML/blob/master/src/RemoteTool.js)
 
