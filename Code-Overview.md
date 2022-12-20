@@ -15,6 +15,11 @@ This section is a work in progress.
 
 The following layered architecture diagram represents AnimUML's high-level code organization.
 
+<!--
+  Added empty <tr></tr> between each row to effectively disable alternating row coloring.
+  See https://stackoverflow.com/a/64024586
+  Had to adapt rowspans.
+-->
 <table align="center">
   <tr>
     <td colspan="4" align="center"><a href="#presentation">Presentation</a></td>
