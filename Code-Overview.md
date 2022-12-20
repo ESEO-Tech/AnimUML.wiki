@@ -17,24 +17,24 @@ The following layered architecture diagram represents AnimUML's high-level code 
 
 <table align="center">
   <tr>
-    <td colspan="4" align="center">Presentation</td>
+    <td colspan="4" align="center"><a href="#presentation">Presentation</a></td>
   </tr>
   <tr>
-    <td rowspan="2" align="center">Diagram</td>
-    <td rowspan="2" align="center">Transformation</td>
-    <td colspan="2" align="center">Analysis</td>
+    <td rowspan="2" align="center"><a href="#diagram">Diagram</a></td>
+    <td rowspan="2" align="center"><a href="#transformation">Transformation</a></td>
+    <td colspan="2" align="center"><a href="#analysis">Analysis</a></td>
   </tr>
   <tr>
-    <td align="center">Execution/Semantics</td>
-    <td rowspan="3" align="center">External analysis tools</td>
+    <td align="center"><a href="#executionsemantics">Execution/Semantics</a></td>
+    <td rowspan="3" align="center"><a href="#external-analysis-tools">External analysis tools</a></td>
   </tr>
   <tr>
-    <td colspan="3" align="center">Model Representation</td>
+    <td colspan="3" align="center"><a href="#model-representation">Model Representation</a></td>
   </tr>
   <tr>
-    <td align="center">Load/Save</td>
-    <td align="center">Export</td>
-    <td align="center">Code Generation</td>
+    <td align="center"><a href="#loadsave">Load/Save</a></td>
+    <td align="center"><a href="#export">Export</a></td>
+    <td align="center"><a href="#code-generation">Code Generation</a></td>
   </tr>
 </table>
 
@@ -96,6 +96,9 @@ Some modules corresponding to each element of this diagram are listed below.
     * [AnimUMLStaticAnalysis.js](https://github.com/ESEO-Tech/AnimUML/blob/master/src/AnimUMLStaticAnalysis.js)
     * [Explorer.js](https://github.com/ESEO-Tech/AnimUML/blob/master/src/Explorer.js)
       * deprecated in favor of [z2mc](https://github.com/teodorov/z2mc-javascript)
+    * [ParallelExplorer.js](https://github.com/ESEO-Tech/AnimUML/blob/master/src/ParallelExplorer.js)
+      * asynchronous version of Explorer.js
+      * when used with PooledEngine.js, several concurrent steps can be executed on remotely connected engines
     * [DiffExplorer.js](https://github.com/ESEO-Tech/AnimUML/blob/master/src/DiffExplorer.js)
     * [AnalysisWorker.js](https://github.com/ESEO-Tech/AnimUML/blob/master/src/AnalysisWorker.js)
 
@@ -136,6 +139,8 @@ Some modules corresponding to each element of this diagram are listed below.
 ### Export
 
   * [Export2tUML.js](https://github.com/ESEO-Tech/AnimUML/blob/master/src/Export2tUML.js)
+  * [ExportUtils.js](https://github.com/ESEO-Tech/AnimUML/blob/master/src/ExportUtils.js)
+
 
 ### Code Generation
 
@@ -146,6 +151,7 @@ Some modules corresponding to each element of this diagram are listed below.
   * [Utils.js](https://github.com/ESEO-Tech/AnimUML/blob/master/src/Utils.js)
   * [ASTUtils.js](https://github.com/ESEO-Tech/AnimUML/blob/master/src/ASTUtils.js)
   * [TemplateUtils.js](https://github.com/ESEO-Tech/AnimUML/blob/master/src/TemplateUtils.js)
+  * [ResourcePool.js](https://github.com/ESEO-Tech/AnimUML/blob/master/src/ResourcePool.js)
 
 <!--
   * [](https://github.com/ESEO-Tech/AnimUML/blob/master/src/)
