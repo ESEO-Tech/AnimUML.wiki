@@ -19,18 +19,22 @@ The following layered architecture diagram represents AnimUML's high-level code 
   <tr>
     <td colspan="4" align="center"><a href="#presentation">Presentation</a></td>
   </tr>
+  <tr></tr>
   <tr>
-    <td rowspan="2" align="center"><a href="#diagram">Diagram</a></td>
-    <td rowspan="2" align="center"><a href="#transformation">Transformation</a></td>
+    <td rowspan="3" align="center"><a href="#diagram">Diagram</a></td>
+    <td rowspan="3" align="center"><a href="#transformation">Transformation</a></td>
     <td colspan="2" align="center"><a href="#analysis">Analysis</a></td>
   </tr>
+  <tr></tr>
   <tr>
     <td align="center"><a href="#executionsemantics">Execution/Semantics</a></td>
-    <td rowspan="3" align="center"><a href="#external-analysis-tools">External Analysis Tools</a></td>
+    <td rowspan="5" align="center"><a href="#external-analysis-tools">External Analysis Tools</a></td>
   </tr>
+  <tr></tr>
   <tr>
     <td colspan="3" align="center"><a href="#model-representation">Model Representation</a></td>
   </tr>
+  <tr></tr>
   <tr>
     <td align="center"><a href="#loadsave">Load/Save</a></td>
     <td align="center"><a href="#export">Export</a></td>
