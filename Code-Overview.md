@@ -98,7 +98,7 @@ Some modules corresponding to each element of this diagram are listed below.
       * deprecated in favor of [z2mc](https://github.com/teodorov/z2mc-javascript)
     * [ParallelExplorer.js](https://github.com/ESEO-Tech/AnimUML/blob/master/src/ParallelExplorer.js)
       * asynchronous version of Explorer.js
-      * when used with PooledEngine.js, several concurrent steps can be executed on remotely connected engines
+      * when used with PooledEngine.js, several steps can be executed concurrently on remotely connected engines
     * [DiffExplorer.js](https://github.com/ESEO-Tech/AnimUML/blob/master/src/DiffExplorer.js)
     * [AnalysisWorker.js](https://github.com/ESEO-Tech/AnimUML/blob/master/src/AnalysisWorker.js)
 
